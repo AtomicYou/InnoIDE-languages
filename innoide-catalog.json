@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "arduino",
+      "name": "Arduino / Iskra Uno",
+      "version": "1.0.0",
+      "extensions": [
+        ".ino"
+      ],
+      "description": "Сборка и загрузка скетчей для Arduino и Амперка Iskra Uno. Нужны Arduino CLI и платформа платы, для Uno — arduino:avr.",
+      "sha256": "c872af73dc6169ad25ae6edca0568ce7b4bd4d73fb1615e5e47ddf0305a0b112",
+      "bytes": 17808
+    },
+    {
+      "id": "zonnon",
+      "name": "Zonnon",
+      "version": "1.0.0",
+      "extensions": [
+        ".znn"
+      ],
+      "description": "Консольные программы на Zonnon для Windows. Нужны .NET Framework, компилятор zc.exe и библиотека Zonnon.RTL.dll рядом с ним.",
+      "sha256": "1f2142b49214c50816b79871d697881a12938225a016c49a5845241a8b1c3669",
+      "bytes": 9319
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "version": "1.0.0",
+      "extensions": [
+        ".cs"
+      ],
+      "description": "Пример консольного проекта C# для .NET 8. Нужен .NET SDK с поддержкой net8.0. Одной среды .NET Runtime недостаточно.",
+      "sha256": "6bea19d902c0e7be9b1665c1c59b290474b3920f16fada092364ddd1f7595cdb",
+      "bytes": 2842
+    }
+  ]
+}
